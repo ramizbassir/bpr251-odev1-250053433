@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uygulama_adi">Kitaplığım</string>
+    <string name="kimlik_satiri" translatable="false">BPR251 Ödev 1 | Ramiz Başir | 250053433</string>
+    <string name="yildiz" translatable="false">★</string>
+
+    <!-- Türler -->
+    <string name="tumu">Tümü</string>
+    <string name="tur_roman">Roman</string>
+    <string name="tur_bilim_kurgu">Bilim Kurgu</string>
+    <string name="tur_polisiye">Polisiye</string>
+    <string name="tur_tarih">Tarih</string>
+    <string name="tur_diger">Diğer</string>
+
+    <!-- Liste ekranı -->
+    <string name="kitap_ekle">Kitap ekle</string>
+    <string name="ozet_satiri">%1$d kitap · %2$d okundu · %3$d sayfa okundu</string>
+    <string name="bos_liste">Bu seçimde kitap yok.</string>
+    <string name="baslanmadi">Henüz başlanmadı</string>
+    <string name="sayfa_durumu">%1$d / %2$d sayfa (%%%3$d)</string>
+    <string name="okundu">✓ Okundu</string>
+    <string name="okundu_puanli">✓ Okundu %1$s</string>
+
+    <!-- Detay ekranı -->
+    <string name="yazar_bilgisi">Yazar: %1$s</string>
+    <string name="tur_bilgisi">Tür: %1$s</string>
+    <string name="okunan_sayfa">Okunan sayfa</string>
+    <string name="guncelle">Güncelle</string>
+    <string name="hata_okunan_sayfa">0 ile %1$d arasında bir sayı girin</string>
+    <string name="mesaj_baslanmadi">Başlamaya ne dersin?</string>
+    <string name="mesaj_guzel_gidiyor">Güzel gidiyor</string>
+    <string name="mesaj_yariyi_gecti">Yarıyı geçtin</string>
+    <string name="mesaj_bitti">Tebrikler, bitirdin!</string>
+    <string name="puan_yok">Puan: henüz verilmedi (kitap bitince verilir)</string>
+    <string name="puan_bilgisi">Puan: %1$s</string>
+    <string name="puan_1" translatable="false">1</string>
+    <string name="puan_2" translatable="false">2</string>
+    <string name="puan_3" translatable="false">3</string>
+    <string name="puan_4" translatable="false">4</string>
+    <string name="puan_5" translatable="false">5</string>
+    <string name="paylas">Paylaş</string>
+    <string name="paylasim_metni">Sana bir kitap öneriyorum: %1$s, %2$s</string>
+    <string name="internette_ara">İnternette ara</string>
+    <string name="kitabi_sil">Kitabı sil</string>
+    <string name="kitap_bulunamadi">Kitap bulunamadı</string>
+    <string name="uygulama_bulunamadi">Bunu açabilecek bir uygulama bulunamadı</string>
+
+    <!-- Ekleme ekranı -->
+    <string name="kitap_adi">Kitap adı</string>
+    <string name="yazar">Yazar</string>
+    <string name="sayfa_sayisi">Sayfa sayısı</string>
+    <string name="tur">Tür</string>
+    <string name="kaydet">Kaydet</string>
+    <string name="hata_ad_bos">Kitap adı boş olamaz</string>
+    <string name="hata_yazar_bos">Yazar boş olamaz</string>
+    <string name="hata_sayfa_sayisi">%1$d ile %2$d arasında bir tam sayı girin</string>
+</resources>

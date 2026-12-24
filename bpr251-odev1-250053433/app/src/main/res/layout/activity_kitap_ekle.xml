@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ekran_zemin"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    tools:context=".KitapEkleActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/kitap_ekle"
+            android:textColor="@color/yazi_ana"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@+id/etAd"
+            android:text="@string/kitap_adi"
+            android:textColor="@color/yazi_ana"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etAd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/kitap_adi"
+            android:inputType="textCapWords"
+            android:maxLength="100"
+            android:minHeight="48dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@+id/etYazar"
+            android:text="@string/yazar"
+            android:textColor="@color/yazi_ana"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etYazar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/yazar"
+            android:inputType="textPersonName|textCapWords"
+            android:maxLength="100"
+            android:minHeight="48dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@+id/etSayfaSayisi"
+            android:text="@string/sayfa_sayisi"
+            android:textColor="@color/yazi_ana"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etSayfaSayisi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/sayfa_sayisi"
+            android:inputType="number"
+            android:maxLength="5"
+            android:minHeight="48dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/tur"
+            android:textColor="@color/yazi_ana"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgTur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btnKaydet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/kaydet" />
+    </LinearLayout>
+</ScrollView>

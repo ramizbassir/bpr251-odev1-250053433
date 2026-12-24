@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ana_renk">#2F5D50</color>
+    <color name="ana_renk_ustu">#FFFFFF</color>
+    <color name="ekran_zemin">#F7F5F0</color>
+    <color name="yazi_ana">#23211C</color>
+    <color name="yazi_ikincil">#5F5B52</color>
+    <color name="satir_zemin">#FFFFFF</color>
+    <color name="satir_zemin_bitti">#DDEFE3</color>
+    <color name="durum_baslanmadi">#5F5B52</color>
+    <color name="durum_yarim">#9A4B00</color>
+    <color name="durum_bitti">#1E6B3C</color>
+    <color name="silme_rengi">#B3261E</color>
+</resources>

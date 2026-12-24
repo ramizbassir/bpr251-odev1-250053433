@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uygulama_adi">My Library</string>
+
+    <string name="tumu">All</string>
+    <string name="tur_roman">Novel</string>
+    <string name="tur_bilim_kurgu">Science Fiction</string>
+    <string name="tur_polisiye">Crime</string>
+    <string name="tur_tarih">History</string>
+    <string name="tur_diger">Other</string>
+
+    <string name="kitap_ekle">Add book</string>
+    <string name="ozet_satiri">%1$d books · %2$d finished · %3$d pages read</string>
+    <string name="bos_liste">No books in this selection.</string>
+    <string name="baslanmadi">Not started yet</string>
+    <string name="sayfa_durumu">%1$d / %2$d pages (%3$d%%)</string>
+    <string name="okundu">✓ Finished</string>
+    <string name="okundu_puanli">✓ Finished %1$s</string>
+
+    <string name="yazar_bilgisi">Author: %1$s</string>
+    <string name="tur_bilgisi">Genre: %1$s</string>
+    <string name="okunan_sayfa">Pages read</string>
+    <string name="guncelle">Update</string>
+    <string name="hata_okunan_sayfa">Enter a number between 0 and %1$d</string>
+    <string name="mesaj_baslanmadi">How about starting it?</string>
+    <string name="mesaj_guzel_gidiyor">Going well</string>
+    <string name="mesaj_yariyi_gecti">You are past halfway</string>
+    <string name="mesaj_bitti">Congratulations, you finished it!</string>
+    <string name="puan_yok">Rating: none yet (available when finished)</string>
+    <string name="puan_bilgisi">Rating: %1$s</string>
+    <string name="paylas">Share</string>
+    <string name="paylasim_metni">I recommend this book: %1$s, %2$s</string>
+    <string name="internette_ara">Search the web</string>
+    <string name="kitabi_sil">Delete book</string>
+    <string name="kitap_bulunamadi">Book not found</string>
+    <string name="uygulama_bulunamadi">No app found to open this</string>
+
+    <string name="kitap_adi">Book title</string>
+    <string name="yazar">Author</string>
+    <string name="sayfa_sayisi">Number of pages</string>
+    <string name="tur">Genre</string>
+    <string name="kaydet">Save</string>
+    <string name="hata_ad_bos">Title cannot be empty</string>
+    <string name="hata_yazar_bos">Author cannot be empty</string>
+    <string name="hata_sayfa_sayisi">Enter a whole number between %1$d and %2$d</string>
+</resources>
